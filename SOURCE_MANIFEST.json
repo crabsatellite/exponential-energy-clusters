@@ -1,0 +1,1268 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "ENDPOINTS.md",
+      "bytes": 1843,
+      "sha256": "ccdda92c06d70e7bb921c46f5d04259a0a47366208607b4930f9bbd7b1778ce0"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneActualNoSplit.lean",
+      "bytes": 5279,
+      "sha256": "ab751792242d9e5861f36b4b73471a8c93cc23d97ca8898c209c4594e2aa96b2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneAllMinima.lean",
+      "bytes": 2373,
+      "sha256": "c675e1e234aeeed897285097a7c6e66dd30e952e72577dc72b77a4b3b4535ce0"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneClusterCusp.lean",
+      "bytes": 5819,
+      "sha256": "f722a793f7b352dafbec97ced3a74fef4297f6f624731877d83c4ce35405318f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneClusterGeometry.lean",
+      "bytes": 4803,
+      "sha256": "18e357ff6b9d656b89625f8438a4fea38acdf8e7985775fc9ef40c58c91a3e56"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneCoupledConsumer.lean",
+      "bytes": 5534,
+      "sha256": "816e733de4723f15f597309572141a799a9203d669e3bc398b7c79c996f95124"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneCusp.lean",
+      "bytes": 4832,
+      "sha256": "45c0ef2ba603b6970e7912c9ddcc4408e1d6a7c95d8c7c0895c8f74947f0c89e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneCuspDominance.lean",
+      "bytes": 2236,
+      "sha256": "9b3fdb36b840111f1af70400e025370ed399352238b4ac8ed65d68e24c8644cc"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneDisplacementLimits.lean",
+      "bytes": 3165,
+      "sha256": "588994cd519f298a36916beb407568ea26b99870e5ed1a12668acdf3b58d4020"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneEnergyPartition.lean",
+      "bytes": 2799,
+      "sha256": "e2ab27b0f6dcc1ccaa428e5c68c033bf55155436df9ded72ea6526a5cc3fad7a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneFDerivProjection.lean",
+      "bytes": 1922,
+      "sha256": "13c5866fa671af35f3c9e11964edc8a350ebc1f4d5a88031a968b9c06c2c2d3d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneInteriorBalance.lean",
+      "bytes": 5179,
+      "sha256": "eb0f4e5424574a03ce3f3d102d856363bcea45a2be4a6a178558ea7652003164"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneInteriorStationarity.lean",
+      "bytes": 1964,
+      "sha256": "7aa3146b4659638aced9fae74ab15e3204a28e5aca69292524799952f1ef8417"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneKernelPair.lean",
+      "bytes": 2032,
+      "sha256": "4afe2f18dc602f9704e07ad4b3683078eec3d76c612a816793f260b9eed55e47"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneLocalMinimum.lean",
+      "bytes": 5254,
+      "sha256": "01df81e0bc588e362c6f28c72bde13a5a47a4fcde28da78b30892cd5b610a976"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneMixedBridge.lean",
+      "bytes": 2714,
+      "sha256": "5454e2d43a2c3d57f65dbb242e39208d299894a87b42d35184aba114fb391617"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneMixedRemainder.lean",
+      "bytes": 1600,
+      "sha256": "39954ccc614c60aa96babbe2403c1645944de70ed8db53acd2be18ce12de1de5"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneMixedRemainderNorm.lean",
+      "bytes": 1587,
+      "sha256": "a3ecc1b341b2b52c3c69752a542f5f48d213e48908c9c566ceb3dfb6a54e18a2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneOriginalChart.lean",
+      "bytes": 5334,
+      "sha256": "10e243382a550978acc947ff90589e7751900b1a6aaae1484c59dfe3969492ea"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOnePersistenceGeometry.lean",
+      "bytes": 4680,
+      "sha256": "83069d38229a03af984ed42dd6a792a2cfa0999abc769016c808ec391b4c2e7e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneReducedEnergy.lean",
+      "bytes": 5728,
+      "sha256": "93636ebfc531974e791619e0aafb3d4884bb263f03c6b63f2726af18b81e4c96"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneReducedFeasibility.lean",
+      "bytes": 5636,
+      "sha256": "b0df64694e6b2dc8550d4a619f74c67078dc2aa296aeb23ae46ab633b96b2ee3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneReducedStrictComparison.lean",
+      "bytes": 4189,
+      "sha256": "984dbe67fc9429289f9fd92d39369b4b0de16b92789d81012085a6789b0ec8d3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneRegularAnalytic.lean",
+      "bytes": 4642,
+      "sha256": "48e86d3fd33ab229af18336117cc304c9a57a8f5a2e74af20fadb0eafb08685a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneRegularBranchDerivative.lean",
+      "bytes": 2629,
+      "sha256": "46e71d1de895f297ac3fe1be0cb3ea48498385c80e64cdbd6dc804618a1cf394"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AboveOneRegularMixedBound.lean",
+      "bytes": 2858,
+      "sha256": "d94da47baa32bfb79fec6e93aacef2ca60e607d81e65c42ee26428bbca8be783"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualAnalyticFaceBranch.lean",
+      "bytes": 4298,
+      "sha256": "b2cafd251bb14c57e8feb8ee2573686074572dff32f72a996e04937027e987bc"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualClusterPairForceError.lean",
+      "bytes": 6080,
+      "sha256": "6343182b16d9520d04be9e99473631142bda1b22a11faaf9c098a5f84d4bc8a2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualClusterRatioBounds.lean",
+      "bytes": 4512,
+      "sha256": "58cc98cd90ac2c53a1e875e74c1203a9dc9d3bbe209b7a82212d38e84ee5bdab"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCollisionLimits.lean",
+      "bytes": 5172,
+      "sha256": "2e7a993357ef5f17c127fcec7d476ada4332f8ff474fef4185bdf9b6109e6440"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualConsecutiveRatios.lean",
+      "bytes": 5537,
+      "sha256": "9c8062c0e9e918c9df84e4823141ec04b27c58514fdea570a242e8337c593571"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCoordinatePrefactor.lean",
+      "bytes": 4851,
+      "sha256": "e925b762ff8deba877663c47cc1695b74028f0e6373cd93d3a8978cea61e6260"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCoordinateRelativeError.lean",
+      "bytes": 4560,
+      "sha256": "5e786b1643909e2b1e4395eed297815cbc43b8fdd56c1ae323be6d8431133dae"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCoupledAnalyticBranch.lean",
+      "bytes": 3998,
+      "sha256": "90604eb5536680b886b1d0e2b0aa127660b092b4ab1e9e1d8d8a2ec5cac46e10"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalAbsorbedBalance.lean",
+      "bytes": 8036,
+      "sha256": "db7d0ed55689d7b5c1689ff7a250a5465941516d8f56dbdb094364aa33263a3d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalAllEndpointResidual.lean",
+      "bytes": 8316,
+      "sha256": "700317ae5777bfce8e290b455ae7f85370bb04491a277f62098153d38f1c7e73"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalCluster.lean",
+      "bytes": 4589,
+      "sha256": "629d0923a340f3242df9400df958233cef13cb5173464ac27fc84c2ef9ead1a2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalForceBalance.lean",
+      "bytes": 4055,
+      "sha256": "62576ef4d4b73719d25e3674e32ea00c7c328f245b61f77f9ac20759fd61046a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalLeftForceApproximation.lean",
+      "bytes": 14212,
+      "sha256": "fcfd4104360addf0a848880591073b14e1101c95fc64e09042d8bc9f7fdf2e70"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalNormalization.lean",
+      "bytes": 5467,
+      "sha256": "66a73d7fe57d9cf09ae1ee3071ecc923b970edfa0cd0b78b49134abb463fa4be"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalRatioFinal.lean",
+      "bytes": 5447,
+      "sha256": "61a98093513ca8091128798b5d1147e8a1ad48a71141acb03094647101d5ca87"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedBoundaryForces.lean",
+      "bytes": 10541,
+      "sha256": "1d8fb5677959125eaad71285e91495ff17b070b4e448a57dfa1d16fc88a16012"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedBranch.lean",
+      "bytes": 5306,
+      "sha256": "7f7326b29bc4555de2d3748dcb60c6d9a145f00140830dbb7606725f4a11e10c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedComparison.lean",
+      "bytes": 5630,
+      "sha256": "dc4657ac85e4b5a7aabbf615f31dc3a97c5d9c79be9d84c9086fcdacefde8eb3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedFeasibility.lean",
+      "bytes": 8775,
+      "sha256": "f28d0179399b539828d3ea2e4f9a89c0baad9ea5839bfb307cc1fe633f9f765d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedForceDerivative.lean",
+      "bytes": 4183,
+      "sha256": "87069f6130f0fc4b3ea70a1303cb902fd1dbb14634b741ba50bad17f617217c7"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedForces.lean",
+      "bytes": 7727,
+      "sha256": "e16e55ee2fa4255ff36fb71f764311ab656fec1a5c1f82e4d24b8a9a288c5b5c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedGeometry.lean",
+      "bytes": 6025,
+      "sha256": "80adadc34a09b02eaea4f2c01d0b5fa091b244951c399326b62923222019a11c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedLength.lean",
+      "bytes": 3801,
+      "sha256": "5b5dae7af5c99cb8e9415b98702bf98ef4ee5cdb31a3a55d30cc9b1e8d210ba9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedOptimizer.lean",
+      "bytes": 2196,
+      "sha256": "e99c16359d4b48c3bf60c37f6f6e05ae58067c315d93f3a008161c4b856b184e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedResidual.lean",
+      "bytes": 5809,
+      "sha256": "736041ac23f1d3b2d09b2f556724e6788029f57afc20cac505e5d38ba1aa0ab3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalReducedSymmetry.lean",
+      "bytes": 4495,
+      "sha256": "5145db50b3a465fc71a4b395b76b5927aecefc3b88df203f4b0cc92dd6600a37"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalResidualExpansion.lean",
+      "bytes": 3068,
+      "sha256": "af3e4e75a583505ba7fe4942a7d97fe19c14b29b623564a6b976b0e7909af4e8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalRightForceComparison.lean",
+      "bytes": 6282,
+      "sha256": "151868ff346de5cd70fb03bbefbe8ba303f40177779e8346cb772aa9c55c961c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualCriticalSeparation.lean",
+      "bytes": 3693,
+      "sha256": "6cf7a5c106a9c4ced23a9e02f1fc43531ccd640af9cf38ce3a0defce6c1bbbbe"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualDisplacementLimits.lean",
+      "bytes": 2371,
+      "sha256": "77ac6b33457e24c273c71a983e70c2db62135bd3e14e397a5ea9e64f2001c185"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualEndpointDisplacements.lean",
+      "bytes": 5199,
+      "sha256": "8506012f809c9498d9294a9c11d6cd3cb092dae512804412528085c8ca7fd9ee"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualExponentialFaceApproximation.lean",
+      "bytes": 1813,
+      "sha256": "c482b4e5abbb973d0a0a155f46a9aedaa16ddac33d703c94fc2ddeefdda08142"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualExternalPointForceError.lean",
+      "bytes": 2946,
+      "sha256": "e861a509ce71f909391fb41f6f9100ce4d8d343b1d11abe037497d0e9d4d6f59"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualFaceAnalytic.lean",
+      "bytes": 5211,
+      "sha256": "a493e203fe9fd32ae7b0629ce2e3f05932c383208f38ccf4c8b217928967b58f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualFaceBranchGeometry.lean",
+      "bytes": 5331,
+      "sha256": "b9de8cec21fec967369acacd805438ab66251f37510dffdd6a0a1e432e4101ea"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualFaceConfigurationError.lean",
+      "bytes": 4189,
+      "sha256": "bc0db9dd19eb3e1ef150f5b895bef5b536c7e704a772f7786e086b0d8251907a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualFaceDifferentials.lean",
+      "bytes": 3686,
+      "sha256": "5e9b0f76253ba4daf84ce82e3a878d5fdfe9e0adb339abe2ac4df36c200b2d42"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualGridCDFCount.lean",
+      "bytes": 4018,
+      "sha256": "7fb5208119b3f476a8d9c7177d3bc766b02583801024fbfd56ffa581135dc1d6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualInteriorFace.lean",
+      "bytes": 4583,
+      "sha256": "be486e23571cbf9d3f4b9e9abfffc16642886de2170ca1da117b0a4d45efe196"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualInversePowerModelError.lean",
+      "bytes": 1708,
+      "sha256": "a5d17e7b2c6ba353ed50a64fa35a9c48a7f277e340a9d054535f688505cc9569"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualInversePowerVector.lean",
+      "bytes": 5260,
+      "sha256": "1bb29089d4bee774685c7cdb46f3932cb1ca28707a7358ec147aebfb5018cf92"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualLengthExpansion.lean",
+      "bytes": 4886,
+      "sha256": "6c16375c6c6be2e50a419d971e3da26bc61954c370d31df7da641d98ec7e4918"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualLimitCutEquations.lean",
+      "bytes": 3882,
+      "sha256": "3262462f246b3dac9c4b7ab21222579b73cf0a9020522a8621e1dca65df222c6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualLogarithmicRates.lean",
+      "bytes": 3641,
+      "sha256": "f6e1e5d90b2034d922bb95a1cc02a33f506d07eb0a6c0168dc3fc5a0b521176a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualOrderedTransport.lean",
+      "bytes": 4099,
+      "sha256": "5ab1cc42aa35899ceeb688bc371476786e1afc619748c972fc82e5236ad45a4a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualPositivePairForceError.lean",
+      "bytes": 2420,
+      "sha256": "cc1a9297e25c78afefd26578618f047bf06c7cc8a3c1037554f280e65cd9bd00"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualPowerMinimizer.lean",
+      "bytes": 3904,
+      "sha256": "d992f98352f17a129681f7e9d93f13c5c4fd8ea7c98676353ae5c90fd32e9062"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualScalarInversion.lean",
+      "bytes": 5988,
+      "sha256": "1c38923515a0e130bb90fe0caa1f789afdda6836dc8be6b645f57528047f76c9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ActualTriangularForceError.lean",
+      "bytes": 6969,
+      "sha256": "5cf1d6cc0362e307bcedafbf4aee9d3563380ab3f65a0526e30676e365e9bee4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AllEndpointAnalyticPrefactor.lean",
+      "bytes": 3713,
+      "sha256": "9f00d3b03afc5a79efae08aeaa5f6e905e31aad7f833b43969c1b3d83b89f36f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AnalyticBranchExternalForce.lean",
+      "bytes": 3744,
+      "sha256": "500154a0ccc5b07b094e34e5f168e1c80e2760c2c7c650d21a669a9d92ec9a00"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AnalyticBranchScalePrefactor.lean",
+      "bytes": 2857,
+      "sha256": "de5b2ce15033d4471f05f8a31805d67a93598baac54798b340f5e0fdaf7ec239"
+    },
+    {
+      "path": "ExponentialEnergyKernel/AnalyticFaceExternalForceIdentity.lean",
+      "bytes": 5601,
+      "sha256": "6450ed4b928afb3a5f01918cfe8f647fae916e8ff4cdc3657eef7dcb5c37d0a8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredApproximationAlgebra.lean",
+      "bytes": 2569,
+      "sha256": "f03da4028dca1a79f5c599f0199ebd7e3d3b2679fa4efe0371d7c8983c3eb4d2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredApproximationResidual.lean",
+      "bytes": 6509,
+      "sha256": "13eea4f41551ed71c559ddf53c5036a27a8abfee70f5d20f81082c2fbe2c1662"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredCoarseInversion.lean",
+      "bytes": 6213,
+      "sha256": "0a01729d8f766320b1cf8045cc73755e9b3249de55e32d5603516d8d4dd6a222"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredDerivativeRemainder.lean",
+      "bytes": 5296,
+      "sha256": "dc89a916be59f0d9cc795505f2317732470aa035a349e592f9c5b6e4b5dd39fa"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredElementaryRemainders.lean",
+      "bytes": 3374,
+      "sha256": "06d90c90b255ae7c7484a89b6491d978a25560670eaf67d069b0eb53cab09787"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredExactResidual.lean",
+      "bytes": 4799,
+      "sha256": "5ff795d734a32304b829acd8b1a74b1931374d8359dce06074b05095efe3557c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredLengthDerivative.lean",
+      "bytes": 5910,
+      "sha256": "ca330491f778c055c120405fed1242e6be8e15f34fc38fcb5d495cff341fe925"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredLengthRemainder.lean",
+      "bytes": 4409,
+      "sha256": "84c3238a65e0f3b36391d9b8abf6ea9009fce1a9d313d5eab847070670faf58a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredMeanValue.lean",
+      "bytes": 2979,
+      "sha256": "39eded7b2b36178ef070aaf6de5dff96a9634fa7def51c1b0f24453f8b73e16d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredParameters.lean",
+      "bytes": 3592,
+      "sha256": "c6ef0f56fec8f71cc15fe5e2ca8b7923e21d80c43872c32d765069c00f273c67"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredScalarInversion.lean",
+      "bytes": 5858,
+      "sha256": "f07e62b124d285cba49100019565430401bfe16314fe24e146e9fff86ec7ad57"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CenteredSpan.lean",
+      "bytes": 4307,
+      "sha256": "e8a122159380574706e06fb9189851b34c3b2d4bcb01f566ea391f836ca6caaf"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ClusterExternalLimit.lean",
+      "bytes": 5080,
+      "sha256": "960bf4baeaa602b69f778c72f7e73f60a7fd390932a500b963f0250e4ce813b6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ClusterWeightBounds.lean",
+      "bytes": 5834,
+      "sha256": "ec3454e34ae7319ce8446fa5f117224fc87961e31572b020799f1519c6154238"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CollisionMinRule.lean",
+      "bytes": 4608,
+      "sha256": "1b1777274a27b3cf5dd245ea5d420408682fd957b5ce8dbd35ff9d011a65c1ec"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CollisionRatesPaper.lean",
+      "bytes": 3313,
+      "sha256": "c50736c5a7cec54d211b6836b3e4980a7b73915231b0a40b4116a174dd791692"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CountCDFEstimate.lean",
+      "bytes": 7048,
+      "sha256": "360f80ed0d00da09cd49313079a5c3fc50a281fe892fdbba75ed8b2f287fade6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CountCDFGeometry.lean",
+      "bytes": 7089,
+      "sha256": "b2ed47e190be6c0487ce1cf6b2f7224289e90e545e10ea67d5a7d8cb049dec14"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CountCDFUniform.lean",
+      "bytes": 4146,
+      "sha256": "ac841284431ec0132440c9ca41ee1a2c5060f39d5e0ad81b70e812ba5f02a3ba"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CoupledBranchConsumers.lean",
+      "bytes": 3999,
+      "sha256": "7e99ca79c828f195c045f2797b8f0d8b7e76369d305fcbe1bb15b92fc81539b9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CoupledStationaryAnalytic.lean",
+      "bytes": 4603,
+      "sha256": "bf2e8635ca7d528463f3336f11afffe19c72d6cca94966772d8c3969511aabe6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CoupledStationaryEquation.lean",
+      "bytes": 2475,
+      "sha256": "c22b05be20a5f245e16b21280f0ea3c7575ddf1f3300dc1f8a3e959957024965"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CoupledStationaryJacobian.lean",
+      "bytes": 2833,
+      "sha256": "497bf71ad8c89499915d5f58676955891d0f03ddebe65f4d88f80f6642988b15"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalBalanceAbsorption.lean",
+      "bytes": 3971,
+      "sha256": "a1891bcb12c8411c47c9fb613305effef8ce39c7d9fea6ed525948ec1f75762c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalBalanceExplicit.lean",
+      "bytes": 3796,
+      "sha256": "78c180ff2b01d33ea8a2855b541e8e47272484ac624e4806eeaa56cb8ac496d9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalClusterRestriction.lean",
+      "bytes": 5588,
+      "sha256": "56198c0447d8fd54410b5f5e1961dd8df46929de57842ec97b171ec7c185e311"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalCoarseRatioBound.lean",
+      "bytes": 2016,
+      "sha256": "1596c06054436d59e2631198cf7c4d4ead92835f7c2158197cc40642f040318c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalEndpointComparison.lean",
+      "bytes": 6623,
+      "sha256": "eba318bb85e38700ebaa501588a5d5debbaade60cca88ea56aa7638314ced2c8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalFaceExternalForce.lean",
+      "bytes": 4775,
+      "sha256": "7d8a9127aff2f89b5f193d53c5b2b460182052c52e988bb75a2d1be8337f3bb7"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalForceParameters.lean",
+      "bytes": 5416,
+      "sha256": "24cdefb6658162208af1ec9582103672059bd751be7d7ede12df4dba0f495540"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalImplicitLogEquation.lean",
+      "bytes": 2834,
+      "sha256": "fca6cff3dde69be344687a012e5893ae4231a851eb73c4a4c06d3383b3e2d15b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalInnerRadius.lean",
+      "bytes": 4282,
+      "sha256": "1db2e3cb1e07bcd508cc16ed73245d85cda615bad7ac1a3f88b3cff10265f86f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalLeftForceDerivativeBound.lean",
+      "bytes": 5489,
+      "sha256": "6830793388ff2baf343dba228219fa7482daf8d7d6cdb33cb13107e1b9b56a57"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalLengthCoefficient.lean",
+      "bytes": 4904,
+      "sha256": "7a19f0e4752b309f21569706f15d12f42a67a8769ac2dc156ca965c941c78126"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalLogCorrectionBounds.lean",
+      "bytes": 1917,
+      "sha256": "0c2aad804a0e742f34327b3d34b3dc40e50e80212839efe5729e2b4e104a095d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalLogRatioEquation.lean",
+      "bytes": 1891,
+      "sha256": "1f38157e2c904676777eb574be01d989a182aa35b863bd5936e76c34c0bc9803"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalLogScaleComparison.lean",
+      "bytes": 2493,
+      "sha256": "9c19148c0765c2956a2441855d8cf0465cbd34bc35dda8a19a5ba5ba975c0117"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalOuterPaper.lean",
+      "bytes": 5448,
+      "sha256": "24b909a8178c8f99112120cbb85fa7729ce4c2badfa87c4fb1a4680e99994f84"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalOuterRightForceAnalytic.lean",
+      "bytes": 3442,
+      "sha256": "b77efb09e2c7448b15d48a92ef801ce3de76df20ac8900e2ca886f2d7a815179"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalOuterScale.lean",
+      "bytes": 5261,
+      "sha256": "1715edab115bfb488344322fa63c9f47af3e2c7747199eeb527c8ff0da46ed18"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalRateLogDivergence.lean",
+      "bytes": 2669,
+      "sha256": "f4488aed8e38fca35445c62a9744d089e6f1e11b548a4e7c46e21d25863984f1"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalRatioAlgebra.lean",
+      "bytes": 2437,
+      "sha256": "131407d2f140c83c4c4567764c0f9e61d1356de6eec47713b2078bdca416633b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalRatioTendsto.lean",
+      "bytes": 2867,
+      "sha256": "1275712a1982419463a07e94648cddefc4fb7079ccb1c9444267f3727508746d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/CriticalSourceSummandIdentity.lean",
+      "bytes": 1829,
+      "sha256": "a4f6076b6190e977555888fca91bc6adca2f03a4d783290ce1a0755f04b2ab39"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EmpiricalMeasures.lean",
+      "bytes": 4911,
+      "sha256": "784e10f97f1f22189ca92cc14070207b06f173404f3eec3729307dba7a0aec49"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EmpiricalParameterBounds.lean",
+      "bytes": 7421,
+      "sha256": "42353c6b88a839b9c488dd240d61089b766e495f88c2e334a6238a011f047d78"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EmpiricalQuantile.lean",
+      "bytes": 5868,
+      "sha256": "cdd08b780b2310656e6b7b83642fd7eb87eb8700d01fac6e72a74086c12aa34c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EmpiricalWeakConvergence.lean",
+      "bytes": 4405,
+      "sha256": "0cd2747ca0b7cb7e278d987ec9318ab202b4962f79e4be9a2f2853f87154ed4d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EndpointDisplacementBounds.lean",
+      "bytes": 3848,
+      "sha256": "5f3ea846c73fd2b1e0c79a2087b5632e3743a097938841f30085871a896061ac"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EndpointInteriorOptimization.lean",
+      "bytes": 4360,
+      "sha256": "5041a5d8e2bca969be5c2c3cb1b097cf2441ba14b4730742ad8afc2ff6297295"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EndpointInteriorSensitivity.lean",
+      "bytes": 2108,
+      "sha256": "4a44ac99d05175bec50b70093fca304d7e9b96a6d9fb9508104962166e8d38b4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EndpointInteriorUniqueness.lean",
+      "bytes": 3553,
+      "sha256": "db867e72e63c5370e4481e7f879ac1da21426aa34b0640cdffc27a390329c862"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EquilibriumCDF.lean",
+      "bytes": 4386,
+      "sha256": "bd0e24a9529329d72ac2dce1f39c4144cae717d3b0063aa42217303dffcbc1b4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/EquilibriumQuantile.lean",
+      "bytes": 4065,
+      "sha256": "293e72d06e30855f8e201c19146b913226210c67da7cb70ff802dc431740fe6b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/ExactConfigurationPaper.lean",
+      "bytes": 6845,
+      "sha256": "c688c8c953d67a50b6594c5ffc89a7d1de103c5b9e81cf539a2bfb39298e3c48"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceApproximationBound.lean",
+      "bytes": 2441,
+      "sha256": "58393d583b19889e8d3e99de0c80bad31fa25a1e7c6fa7767e09e02bab2a9d10"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceCoordinateMaps.lean",
+      "bytes": 3526,
+      "sha256": "4a351fb366dda931cdfca3342911eb652f7dab01ede26af43b72bda02146ab75"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceHessianInvertible.lean",
+      "bytes": 2566,
+      "sha256": "6ae97ede0b559c49f40d9390d8ba73b13588add84f02598236f221e99b35205a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceHessianOperator.lean",
+      "bytes": 4875,
+      "sha256": "92ffdc73dec4c05ad4dd13bf1d09ad7b6c82395ba9a24333ade65035298edd94"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceStationaryAnalytic.lean",
+      "bytes": 2838,
+      "sha256": "1e45462d3d184ee5773c96caa6f4314dc4deddf03db95bd171faa8151dd1d621"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceStationaryEquation.lean",
+      "bytes": 2720,
+      "sha256": "0e54fcd79fa370ba7e53aea371000e6b54c6ce4ebc2d1bb3bedac85253affd40"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FaceStationaryJacobian.lean",
+      "bytes": 3581,
+      "sha256": "7b8722d2258545d1ecc0e4e4f24a80333a454023a9a5ee3fc20a73b26a0501bb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FiniteSizeEnergy.lean",
+      "bytes": 3963,
+      "sha256": "c189d3b11d9f0256d4c69f926ae93b9896707b3e8cac4a792eaf943644fab362"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FiniteSizeOriginalScope.lean",
+      "bytes": 3030,
+      "sha256": "073cc505d4946808835918eeea648b700abc8fae48052933dc3dcc43fbf1ebe2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/FiniteSizePaper.lean",
+      "bytes": 3024,
+      "sha256": "0e209ba2cf60c75ff08a9c3775999b7d94e0478710485d1c1f63c061524b373c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralAllEndpointCriterion.lean",
+      "bytes": 6859,
+      "sha256": "e6f81320cdd7202540187ae0505d1c23770e6615aef72a73d4f08e04861b5323"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralAllEndpointGeometry.lean",
+      "bytes": 4596,
+      "sha256": "af1451ebf1c13ffcfff6ad0bdc46b2a3d151681839a9d24305c0f1f6d104b24f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralAllEndpointValue.lean",
+      "bytes": 4591,
+      "sha256": "00c56ba762d31675a2fc7e108a40c5abd362161f63439a764f311b62c57d4e0f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralBoundaryForces.lean",
+      "bytes": 6723,
+      "sha256": "17f307e594fda96cc82c4130070e3ca8ee11988f4920c8aa5b639a77b58b8dc7"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralCollisionDerivative.lean",
+      "bytes": 4670,
+      "sha256": "a0b50722f37eb3d5453b993b8d9cd19771fe8d3dfe9dfca02e6f2b7fa86ffc8e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralCollisionFeasibility.lean",
+      "bytes": 4929,
+      "sha256": "324c088adf4702ccd08281c3a5e93ff9af3c1822e71dd92055be14c12083438f"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralConvexity.lean",
+      "bytes": 5471,
+      "sha256": "1f92e6da5fdb958af42fff3b34fb954b2d54d1f50c31785bf76c80a1d4fc0da8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralCoordinates.lean",
+      "bytes": 2872,
+      "sha256": "d405bfb08ed039614eea2121f7a2d78e9ad6f030831d6625d4d9ec1f853c1367"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralEndpointBlock.lean",
+      "bytes": 4579,
+      "sha256": "f44271de5653d37a1354ec9bc4d16782cab98df352cb2e970fcc41d38bb033b5"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralEnergyBlocks.lean",
+      "bytes": 5719,
+      "sha256": "70c513a8b76f744e1864b219c1044112ca78740198a7549ee8d0e5ba85c6c8d8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralExistence.lean",
+      "bytes": 4118,
+      "sha256": "54f6e078b88e5d97878fdaade1556aa1f72fa71fac60429a324c72cd81839500"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralFirstParameter.lean",
+      "bytes": 3799,
+      "sha256": "ec2e3ae876d2d33a811ad4e884b42ccf1d6c853f53f3e05b5a89d146dc4fedea"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralFirstPositive.lean",
+      "bytes": 3403,
+      "sha256": "b6fdbc5d4c2420654a2df96ea4daa012c4ad08c8c52befba21b1ee09fb665741"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralForceEnergy.lean",
+      "bytes": 4973,
+      "sha256": "f35947771b6b8b9aaa6617ce5e047399f098904baa22c10886243f771ddd705b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralForceIncidence.lean",
+      "bytes": 4691,
+      "sha256": "90af6863ee05f22bd12309c7ce6fba91ccf4556f470deee10b01b3adef9331ac"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralGap.lean",
+      "bytes": 5223,
+      "sha256": "7f474149f6a8fd3bbed2e11b0e7ffff82222d00b1294a52d118f6419b9603894"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralGridStructure.lean",
+      "bytes": 3288,
+      "sha256": "fb0d8b77b1d1cd136f141c8799a845fd6c2f19f0efcee25b4447efc483599d8d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralInactiveCuts.lean",
+      "bytes": 4598,
+      "sha256": "544d005c7a4643fa2e1957c9bcf0cca00662c183e7e23366f0bec439eedd79fd"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralInactiveRange.lean",
+      "bytes": 4302,
+      "sha256": "bbf9829f06445df9d0d970263e9dabab157a06929d639c6463e1dc6c7899cfdd"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralInteriorIndex.lean",
+      "bytes": 5575,
+      "sha256": "c92e905ec6a00b48f9fa753169903416452415db9e90d48cfe729793a283690e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralInteriorPositions.lean",
+      "bytes": 3955,
+      "sha256": "2d7543037562181b9aa4c22c8c620fb05f3fef3b0e1ac056663392d5d8bea729"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralInteriorValue.lean",
+      "bytes": 4570,
+      "sha256": "cb319c098e51e4ee180ab3dd268788d4528226bdd6bc5b92acebfccb58f57dab"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralKKTNecessary.lean",
+      "bytes": 4445,
+      "sha256": "4b57683291e25b324c86e944dccfee950089a5ad13546a0abaee288714a3669b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralLengthSelection.lean",
+      "bytes": 7250,
+      "sha256": "e8f5535e5d0ef1e9ae4198eaa8ce8175a9d740253220dca7213fb9bb69d1f0f8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralNoInteriorCollisions.lean",
+      "bytes": 5605,
+      "sha256": "3950d0e6713ab32b7ff00355b1880fd7347b5a4b939fe5b633df409c95ff3314"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralParameterRange.lean",
+      "bytes": 3779,
+      "sha256": "1b94edefdadc30950a6a8b1978c83f55e37fd534d026f82b576b488db20505c3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralPointForces.lean",
+      "bytes": 5772,
+      "sha256": "06e56d9de8b9c3bb97b340700a848c886dfed47c144f8451889760b4144dd991"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralPositionalCuts.lean",
+      "bytes": 2953,
+      "sha256": "17f8eba4fd4aa0a2ee9a58867db2d1738b0b886c0392f5797ee95d3d75c46287"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralPositionalUniqueness.lean",
+      "bytes": 4246,
+      "sha256": "fb9ada7107a489d4f439d3af109ece5ff55beaa9d325050e1f849a8829ac7e81"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralPrefixCuts.lean",
+      "bytes": 6350,
+      "sha256": "281c99aa44a0e46afb0604fc9cff62922ff39decae79950e7c146d24a032cdeb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralReflection.lean",
+      "bytes": 4209,
+      "sha256": "a395361fcc525511d024d6b82e21c1ec2d280951a226027d2c207b73c85ff2bb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralRigidity.lean",
+      "bytes": 3629,
+      "sha256": "395081039989cc1cee8da27360810d406ea18f11258ec66bb1c1921c866e1eef"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralScalarLength.lean",
+      "bytes": 3803,
+      "sha256": "28788fb971dc1093036c602b1e09565194a3e19b0e6fdf8fb2537cc39de297f9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralScalarSpan.lean",
+      "bytes": 4699,
+      "sha256": "a9b2606e1c9b2d7cf952d8203829bbc6d54cbb1b310d30aaf0b7bfbe32a23d25"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralSpanReduction.lean",
+      "bytes": 3855,
+      "sha256": "26f600b5dbc0ede597c6cc29e5ea58ca2f51a10ba89e9bd1f7d7baa4ea620df3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralStationarity.lean",
+      "bytes": 5861,
+      "sha256": "9e9188a0c46a3d953585c12f341f752acb124e5fdc553f0c4536673a4ada54ce"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralThresholdCoverage.lean",
+      "bytes": 3301,
+      "sha256": "8dd78b4c18fba6ff746dafa4ff8ba743eed114aced4c4fb7cdc7dc14bd24d76c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralThresholdOrder.lean",
+      "bytes": 4722,
+      "sha256": "709652fe222967e978727f75af4f2c53d71908b0a97ae87eb2de1bf70c83df38"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralTransfer.lean",
+      "bytes": 4961,
+      "sha256": "59d345e089ab8077d4e226101d393b244217f3b95907438000d90fa7aae09bc4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GeneralTransport.lean",
+      "bytes": 4306,
+      "sha256": "b12e7202b4454fb52481a1048f72c156962036786e82695cdde39cf0dfbc15c5"
+    },
+    {
+      "path": "ExponentialEnergyKernel/GridCDFCount.lean",
+      "bytes": 3444,
+      "sha256": "7733eb530a4d4ef3ba7f8fbd84b954839a821d80af95c38861da217ce4255a57"
+    },
+    {
+      "path": "ExponentialEnergyKernel/IntegralLogBounds.lean",
+      "bytes": 3958,
+      "sha256": "4d14ae884de163d7d458aa43d9201b2f32b6ea62c6a120c2a53f5ae18667a663"
+    },
+    {
+      "path": "ExponentialEnergyKernel/LargeNCenterBound.lean",
+      "bytes": 4980,
+      "sha256": "13eed27f03a0dca0c8ead65c7b696a1f883a81bc8a823037610bfae9a2088b14"
+    },
+    {
+      "path": "ExponentialEnergyKernel/LargeNForceGrowth.lean",
+      "bytes": 3927,
+      "sha256": "88972cd66298adca2f9f87afb8673ab5ac82f5fb55804bacd765bd9f37488320"
+    },
+    {
+      "path": "ExponentialEnergyKernel/LargeNInterior.lean",
+      "bytes": 3784,
+      "sha256": "722982e524b0013960b831de5ab1e6c66ca915409b2a38ffb19a039d0c204b3a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/MeasureCDFBound.lean",
+      "bytes": 3841,
+      "sha256": "c4743e618fcc409a2029de66bcf487b0a340ac0b2f0542348b5277940349f2cf"
+    },
+    {
+      "path": "ExponentialEnergyKernel/OrderedTransportOptimality.lean",
+      "bytes": 3408,
+      "sha256": "5170eec98cb07273e4b054b49d6995ebe0efbb55fbc88f2d417ebdaafaff4f55"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PersistencePaper.lean",
+      "bytes": 3912,
+      "sha256": "1a31e8e6408257fa02fa91f913a2393cd4500c8e404070f7130d16fc124d7f68"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PositionalHessianQuadratic.lean",
+      "bytes": 4581,
+      "sha256": "937229f226fc4f9b297c8c0c87449d4182ac34c559fc05c969da455ace4dd65b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PositivePowerAnalytic.lean",
+      "bytes": 2320,
+      "sha256": "4b67836f52f3cabce60c19064d4011dbfb6ef299e109257c63eaa73ad216e519"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PositiveRateExponentialBound.lean",
+      "bytes": 3231,
+      "sha256": "5f6054fa510ab88a90929a3c3722e162094baf22356f8869fc33171de8837f74"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerClusterCut.lean",
+      "bytes": 3406,
+      "sha256": "96f16987210cc35fedabf16af17aa08e72549a74e85b6cb6dc2efc033a5d2329"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerCollisionDominance.lean",
+      "bytes": 5211,
+      "sha256": "247be4d55b26978c3c729658fbf7f45a44c3dc2543b8622195147c64d6441f18"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerCollisionTransfer.lean",
+      "bytes": 5626,
+      "sha256": "0819048d8b1fee460f1631e0d83fad83a94535e5c8af2c660cbc2f9a705c31ee"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerEnergyUniform.lean",
+      "bytes": 2902,
+      "sha256": "81fff725a58d4693697847bbd441954225a68a93bd5c4ad524da93af996ddfe8"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerGapConvexity.lean",
+      "bytes": 3556,
+      "sha256": "8df4af52a356106f8accc8cd54518b257e649cf39a34c861a33f87e874a8dd9e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerKernelConvexity.lean",
+      "bytes": 2231,
+      "sha256": "f08f2e5081b702d2bb1c42f4b0d34f586174f31b93561e96baa05a9fda2f37b4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerKernelCurvature.lean",
+      "bytes": 3619,
+      "sha256": "a48b28f64d52c9971936331aa1c77fa7b6559724e072f0a5ef0eb34a251ba9c3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerKernelUniform.lean",
+      "bytes": 2175,
+      "sha256": "aeae908080be35bd6505d9bd53abae26b35b2e6cc3d979aa21cd6fa71672d88d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerMinimumLimit.lean",
+      "bytes": 4389,
+      "sha256": "c55371a3cebb4cdbc73d5dd86bb26ebfdcb382cb7749c9e7bd612ac4181c08f3"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerMinimumLocalization.lean",
+      "bytes": 3715,
+      "sha256": "47e80ae533bc85f04fba7e24ba482f4ba06e1a066e972b151dda854562f13280"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerNoCollisions.lean",
+      "bytes": 2724,
+      "sha256": "b7a8b1844fa83729f068f5dc89a7aff667f84c7968f4cac211a0413e0d1f9cec"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerPairLimits.lean",
+      "bytes": 2952,
+      "sha256": "8687c7e64e193ad595cba04e608f6b12e1cdeed1d8ca3da9f025ada270561403"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerPointStationarity.lean",
+      "bytes": 5247,
+      "sha256": "c6f7b54173edf69454e012770b99614152ba67f897c2406cb45e06e644af824a"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerPositionalMinimum.lean",
+      "bytes": 6424,
+      "sha256": "094b8f26f51be72b4306f5e74268e3dc74a4db49fd6a138e5210c963f4e53290"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerReflection.lean",
+      "bytes": 2464,
+      "sha256": "60f3bb74cbd8b14befe3930ff2efde6ef70e8f1d76e837b59c2b0b56e32b44c4"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PowerWeightLogDerivative.lean",
+      "bytes": 2529,
+      "sha256": "c7c5fc090d1f6ec81f16b9a172290029d0fadc279b9b6124d804f4ac964ce41e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/PrefactorPaper.lean",
+      "bytes": 3196,
+      "sha256": "42274dbea091ac9974742cd4c404a0635e56f904833734e803c8654d5c88d59d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceAnalyticLinearRemainder.lean",
+      "bytes": 2277,
+      "sha256": "6e0591f4fd60eb661a31ee74699c47a6318a9c7db0e8a21d68677131e4355333"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceAnalyticPrefactor.lean",
+      "bytes": 2909,
+      "sha256": "d6df8ee77547eeac3779a4ad5dcb032a980b9a43c0e9e4458e7f0742a4d08270"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceBalancedBlock.lean",
+      "bytes": 3351,
+      "sha256": "e15c3fdce965df502366f6ca321b5e58f7405e075ecae288b521c41dd923380c"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceCollisionInduction.lean",
+      "bytes": 2859,
+      "sha256": "b239dabeb30d81253a30fcc71876b2ced893f7a2bbadf599440775b9702faa41"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceCutCount.lean",
+      "bytes": 4287,
+      "sha256": "a833f9ad4729494be9a41c5f82a81a6b52aa37998ebd5d23510b61399763b5b6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceDimensionReduction.lean",
+      "bytes": 4252,
+      "sha256": "6fe97f2e7f323557ee4b56e36a36f44f7c3335da43c39d8037fc91487f8c51f0"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceExpComposedExpansion.lean",
+      "bytes": 4818,
+      "sha256": "97644851e56a62198c209d7bf36de5a33ba109a22bee3bf5b55d9cd4be92e35e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceExpQuadraticExpansion.lean",
+      "bytes": 2105,
+      "sha256": "5fe5f9f4491e7fa3b7be92143dc6588089c98bd53fd931a03c8cbc12a6daa5b1"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceExponentialErrorSum.lean",
+      "bytes": 3759,
+      "sha256": "6e839de2d36d899d61935e1a800857e715a83d62546835ee3552a94ba2674b93"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceExponentialErrorTransport.lean",
+      "bytes": 6015,
+      "sha256": "cac068dca5e4229120d20dae96b1ec8fa6d2d2b64df5441ff341569280b74521"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceLastLevel.lean",
+      "bytes": 3869,
+      "sha256": "9fa782d365b813a9f0059418264cc3b0d9f5411b8892b42165c4f3bd16c1f63e"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceMinRuleChain.lean",
+      "bytes": 3402,
+      "sha256": "55d2b8c23895cf8cc7d1c7850e6fb0950be884451a4a2785ba52f3600e89c009"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourcePairForceApproximation.lean",
+      "bytes": 4098,
+      "sha256": "4dce629bb16d6826a7cdeccb7e58eccc282ef00147af8f22cd92e69b53020c99"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourcePositivePairForceSensitivity.lean",
+      "bytes": 2914,
+      "sha256": "4e8f748208d73019df2e50315dedf3fb38d393f95f0a45251b8b8b73fa0c47ff"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourcePowerForceIncidence.lean",
+      "bytes": 3804,
+      "sha256": "5400609fad8d2918016be908d4ead46f2771abec855db682ddd6f230ac559eb6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceRateRatio.lean",
+      "bytes": 3279,
+      "sha256": "531c4fe585b1efcd7bb2267ed5faece6f06092583d1658f536275bffb0408d77"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceReducedLengthDifferential.lean",
+      "bytes": 3502,
+      "sha256": "4e9a82d84135bc755a28da5c92ff26ed42093acb871101e7c3b261cefe3079c1"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceReducedResidualDifferential.lean",
+      "bytes": 1284,
+      "sha256": "e4372c482b2ca8dec244462563044d25c7e3120e9e4fe3306e6507fe80de2eb9"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceTriangularBackSubstitution.lean",
+      "bytes": 3731,
+      "sha256": "5322deec1240233214516d8e8198e31df118e09a92511c1487c72d343930d708"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceTriangularModel.lean",
+      "bytes": 4667,
+      "sha256": "3ed1b52930cf776ef63bda72443fd0ab0b8a9fc7a7f12e03fd9a2dbc4410d9eb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SourceZeroRateSeparation.lean",
+      "bytes": 2796,
+      "sha256": "132e9f6146ed04303ad023c881255176164b5903bb278c7e29fe1d54e6d45fe2"
+    },
+    {
+      "path": "ExponentialEnergyKernel/StrictClusterExponentialBounds.lean",
+      "bytes": 4461,
+      "sha256": "593a8260a6d7b4d66d863de7d22958e7f2af116987256d548cd13a3b0511cd71"
+    },
+    {
+      "path": "ExponentialEnergyKernel/SubcriticalConfiguration.lean",
+      "bytes": 1568,
+      "sha256": "353ea67f30e895bcda8e541a9de9b9b63c817061fcb7aeee18dec68e8332d9a6"
+    },
+    {
+      "path": "ExponentialEnergyKernel/TransportCDFLowerBound.lean",
+      "bytes": 2286,
+      "sha256": "cd25d84fdb2da71cb52dd0d1b901b47c5f4c5e5da3571c54cb5fe841c6c8175d"
+    },
+    {
+      "path": "ExponentialEnergyKernel/TransportCostCuts.lean",
+      "bytes": 5209,
+      "sha256": "980182e957fdea45cbc8af731fa2914666822e5481304cba0d0aa163281a0130"
+    },
+    {
+      "path": "ExponentialEnergyKernel/TransportCutIdentity.lean",
+      "bytes": 4966,
+      "sha256": "985a404054f0e1dd825c61eb17b02484ecec6157c311ece26f7c7a876d226a48"
+    },
+    {
+      "path": "ExponentialEnergyKernel/TransportMarginalCuts.lean",
+      "bytes": 4672,
+      "sha256": "ed548ddff8ae594a5ef0123ca23513e2969525ffb753766d2666e43da359192b"
+    },
+    {
+      "path": "ExponentialEnergyKernel/UniformLogRemainder.lean",
+      "bytes": 2291,
+      "sha256": "07352dc355828f03fd6699da9bfab6017e502fba44fab639550bd74df928b0cb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/UnitIntervalPaper.lean",
+      "bytes": 4049,
+      "sha256": "cf2edbffc6b7732d1ad5da0284d33eb71ca9bfb19129efbbf20c09511adda786"
+    },
+    {
+      "path": "ExponentialEnergyKernel/UnitIntervalResidues.lean",
+      "bytes": 2560,
+      "sha256": "b34b35daccc8329d0d6a8719e6e352f5e9b4b0d62d2da63ce5077737788f0ce5"
+    },
+    {
+      "path": "ExponentialEnergyKernel/UnitIntervalThresholds.lean",
+      "bytes": 3630,
+      "sha256": "e0350b3befc4ce8c049bae8612dfdad8a59fd10e5c4398248e21b1e384e8e9bb"
+    },
+    {
+      "path": "ExponentialEnergyKernel/WassersteinBound.lean",
+      "bytes": 4024,
+      "sha256": "45a4b4b44edf48430633a4044d1559905b809bef0f9c218c823eeaac417376ce"
+    },
+    {
+      "path": "ExponentialEnergyKernel/WassersteinCarrier.lean",
+      "bytes": 5472,
+      "sha256": "474b12c1fe72931f52969a87b11af10d928426e6bf1f03d2df1c657b16e3dcc0"
+    },
+    {
+      "path": "ExponentialEnergyKernel/WholePaperKernelRoot.lean",
+      "bytes": 2168,
+      "sha256": "79a1caded8150a48c507753cb01c07e164e94d139dcd4f83ca4dba54efe17443"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1072,
+      "sha256": "2fa55d1437d35ea8c5d8a27dd604f6ab320acd36887cf13f9ee4a81fbd52ba6a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1617,
+      "sha256": "323389f8871c5eac00dfc425b70051fb8085fe38a76aa2846dfb2872eb56b483"
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3551,
+      "sha256": "741233783a3a434cb036d9fede847b67140a14a5c80e90a524455ea3cc1022c3"
+    },
+    {
+      "path": "lakefile.lean",
+      "bytes": 376,
+      "sha256": "b7dfc6b52cb7052c309fbdc8cc7337a60ce8047a7d2569af7d59923f266c0216"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 26,
+      "sha256": "8b5db2d1b1d33453d63409fd86f5899c7918380553a90b70f09ed56028768cb6"
+    },
+    {
+      "path": "verify_source_manifest.py",
+      "bytes": 409,
+      "sha256": "cfa2e28357d7d2f2bb99f1cf2053ffba1aeef0f1953628c1a391202c29cad882"
+    }
+  ],
+  "proof_source_count": 245,
+  "entrypoint": "ExponentialEnergyKernel.WholePaperKernelRoot",
+  "portable_recipe_execution": "not-run"
+}
